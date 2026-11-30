@@ -1,2103 +1,637 @@
 {
   "version": 1,
-  "semana": "2026-11-23",
-  "actualizado": "2026-11-21T12:07:09Z",
+  "semana": "2026-11-30",
+  "actualizado": "2026-11-30T22:37:00Z",
   "eventos": [
     {
-      "id": "2026-11-21-japon-vs-colombia-sub-17",
-      "titulo": "Japón vs Colombia (Sub 17)",
-      "competencia": "Mundial Sub 17 - Fase de grupos",
+      "id": "2026-11-30-mexico-vs-argentina-sub-17",
+      "titulo": "México vs Argentina (Sub 17)",
+      "competencia": "Mundial Sub 17",
       "tipo": "futbol",
-      "inicio": "2026-11-21T12:30:00Z",
-      "fin": "2026-11-21T14:45:00Z",
+      "inicio": "2026-11-30T15:00:00Z",
+      "fin": "2026-11-30T17:15:00Z",
       "canales": [
-        "DSports"
+        "TyC Sports",
+        "DSports",
+        "DGO"
       ],
       "palabras": [
-        "Japón",
+        "México",
+        "Argentina"
+      ],
+      "destacado": false
+    },
+    {
+      "id": "2026-11-30-lecce-vs-atalanta",
+      "titulo": "Lecce vs Atalanta",
+      "competencia": "Serie A",
+      "tipo": "futbol",
+      "inicio": "2026-11-30T17:30:00Z",
+      "fin": "2026-11-30T19:45:00Z",
+      "canales": [
+        "ESPN 2",
+        "Disney+ Premium",
+        "DGO"
+      ],
+      "palabras": [
+        "Lecce",
+        "Atalanta"
+      ],
+      "destacado": false
+    },
+    {
+      "id": "2026-11-30-cagliari-vs-milan",
+      "titulo": "Cagliari vs Milan",
+      "competencia": "Serie A",
+      "tipo": "futbol",
+      "inicio": "2026-11-30T19:45:00Z",
+      "fin": "2026-11-30T22:00:00Z",
+      "canales": [
+        "ESPN 2",
+        "Disney+ Premium",
+        "DGO"
+      ],
+      "palabras": [
+        "Cagliari",
+        "Milan"
+      ],
+      "destacado": false
+    },
+    {
+      "id": "2026-11-30-espanyol-vs-getafe",
+      "titulo": "Espanyol vs Getafe",
+      "competencia": "LaLiga",
+      "tipo": "futbol",
+      "inicio": "2026-11-30T20:00:00Z",
+      "fin": "2026-11-30T22:15:00Z",
+      "canales": [
+        "ESPN 3",
+        "DGO",
+        "Disney+ Premium"
+      ],
+      "palabras": [
+        "Espanyol",
+        "Getafe"
+      ],
+      "destacado": false
+    },
+    {
+      "id": "2026-11-30-benfica-vs-famalicao",
+      "titulo": "Benfica vs Famalicão",
+      "competencia": "Liga de Portugal",
+      "tipo": "futbol",
+      "inicio": "2026-11-30T20:15:00Z",
+      "fin": "2026-11-30T22:30:00Z",
+      "canales": [
+        "DSports",
+        "DGO"
+      ],
+      "palabras": [
+        "Benfica",
+        "Famalicão"
+      ],
+      "destacado": false
+    },
+    {
+      "id": "2026-11-30-casa-pia-vs-braga",
+      "titulo": "Casa Pia vs Braga",
+      "competencia": "Liga de Portugal",
+      "tipo": "futbol",
+      "inicio": "2026-11-30T20:15:00Z",
+      "fin": "2026-11-30T22:30:00Z",
+      "canales": [
+        "Disney+ Premium"
+      ],
+      "palabras": [
+        "Casa Pia",
+        "Braga"
+      ],
+      "destacado": false
+    },
+    {
+      "id": "2026-12-01-australia-vs-senegal-sub-17",
+      "titulo": "Australia vs Senegal (Sub 17)",
+      "competencia": "Mundial Sub 17",
+      "tipo": "futbol",
+      "inicio": "2026-12-01T12:30:00Z",
+      "fin": "2026-12-01T14:45:00Z",
+      "canales": [],
+      "palabras": [
+        "Australia",
+        "Senegal"
+      ],
+      "destacado": false
+    },
+    {
+      "id": "2026-12-01-mali-vs-republica-dominicana-sub-17",
+      "titulo": "Malí vs República Dominicana (Sub 17)",
+      "competencia": "Mundial Sub 17",
+      "tipo": "futbol",
+      "inicio": "2026-12-01T12:30:00Z",
+      "fin": "2026-12-01T14:45:00Z",
+      "canales": [],
+      "palabras": [
+        "Malí",
+        "República Dominicana"
+      ],
+      "destacado": false
+    },
+    {
+      "id": "2026-12-01-corea-del-sur-vs-japon-sub-17",
+      "titulo": "Corea del Sur vs Japón (Sub 17)",
+      "competencia": "Mundial Sub 17",
+      "tipo": "futbol",
+      "inicio": "2026-12-01T13:00:00Z",
+      "fin": "2026-12-01T15:15:00Z",
+      "canales": [],
+      "palabras": [
+        "Corea del Sur",
+        "Japón"
+      ],
+      "destacado": false
+    },
+    {
+      "id": "2026-12-01-serbia-vs-china-sub-17",
+      "titulo": "Serbia vs China (Sub 17)",
+      "competencia": "Mundial Sub 17",
+      "tipo": "futbol",
+      "inicio": "2026-12-01T13:30:00Z",
+      "fin": "2026-12-01T15:45:00Z",
+      "canales": [],
+      "palabras": [
+        "Serbia",
+        "China"
+      ],
+      "destacado": false
+    },
+    {
+      "id": "2026-12-01-grecia-vs-ecuador-sub-17",
+      "titulo": "Grecia vs Ecuador (Sub 17)",
+      "competencia": "Mundial Sub 17",
+      "tipo": "futbol",
+      "inicio": "2026-12-01T14:30:00Z",
+      "fin": "2026-12-01T16:45:00Z",
+      "canales": [],
+      "palabras": [
+        "Grecia",
+        "Ecuador"
+      ],
+      "destacado": false
+    },
+    {
+      "id": "2026-12-01-egipto-vs-colombia-sub-17",
+      "titulo": "Egipto vs Colombia (Sub 17)",
+      "competencia": "Mundial Sub 17",
+      "tipo": "futbol",
+      "inicio": "2026-12-01T15:00:00Z",
+      "fin": "2026-12-01T17:15:00Z",
+      "canales": [],
+      "palabras": [
+        "Egipto",
         "Colombia"
       ],
       "destacado": false
     },
     {
-      "id": "2026-11-21-manchester-city-vs-fulham",
-      "titulo": "Manchester City vs Fulham",
-      "competencia": "Premier League",
+      "id": "2026-12-01-francia-vs-uganda-sub-17",
+      "titulo": "Francia vs Uganda (Sub 17)",
+      "competencia": "Mundial Sub 17",
       "tipo": "futbol",
-      "inicio": "2026-11-21T12:30:00Z",
-      "fin": "2026-11-21T14:45:00Z",
-      "canales": [
-        "ESPN",
-        "Disney+ Premium"
-      ],
+      "inicio": "2026-12-01T15:30:00Z",
+      "fin": "2026-12-01T17:45:00Z",
+      "canales": [],
       "palabras": [
-        "Manchester City",
-        "Fulham"
+        "Francia",
+        "Uganda"
       ],
       "destacado": false
     },
     {
-      "id": "2026-11-21-alaves-vs-deportivo-la-coruna",
-      "titulo": "Alavés vs Deportivo La Coruña",
-      "competencia": "LaLiga",
+      "id": "2026-12-01-venezuela-vs-argelia-sub-17",
+      "titulo": "Venezuela vs Argelia (Sub 17)",
+      "competencia": "Mundial Sub 17",
       "tipo": "futbol",
-      "inicio": "2026-11-21T13:00:00Z",
-      "fin": "2026-11-21T15:15:00Z",
-      "canales": [
-        "ESPN 3",
-        "Disney+ Premium"
-      ],
+      "inicio": "2026-12-01T15:30:00Z",
+      "fin": "2026-12-01T17:45:00Z",
+      "canales": [],
       "palabras": [
-        "Alavés",
-        "Deportivo La Coruña"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-21-camerun-vs-venezuela-sub-17",
-      "titulo": "Camerún vs Venezuela (Sub 17)",
-      "competencia": "Mundial Sub 17 - Fase de grupos",
-      "tipo": "futbol",
-      "inicio": "2026-11-21T13:30:00Z",
-      "fin": "2026-11-21T15:45:00Z",
-      "canales": [
-        "DSports"
-      ],
-      "palabras": [
-        "Camerún",
-        "Venezuela"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-21-finales-atp-de-turin-semifinal-1",
-      "titulo": "Finales ATP de Turín - Semifinal 1",
-      "competencia": "Finales ATP 2026",
-      "tipo": "tenis",
-      "inicio": "2026-11-21T13:30:00Z",
-      "fin": "2026-11-21T16:30:00Z",
-      "canales": [
-        "ESPN 2",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "ATP",
-        "Turín"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-21-como-vs-cagliari",
-      "titulo": "Como vs Cagliari",
-      "competencia": "Serie A",
-      "tipo": "futbol",
-      "inicio": "2026-11-21T14:00:00Z",
-      "fin": "2026-11-21T16:15:00Z",
-      "canales": [
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Como",
-        "Cagliari"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-21-lazio-vs-lecce",
-      "titulo": "Lazio vs Lecce",
-      "competencia": "Serie A",
-      "tipo": "futbol",
-      "inicio": "2026-11-21T14:00:00Z",
-      "fin": "2026-11-21T16:15:00Z",
-      "canales": [
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Lazio",
-        "Lecce"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-21-bayer-leverkusen-vs-paderborn",
-      "titulo": "Bayer Leverkusen vs Paderborn",
-      "competencia": "Bundesliga",
-      "tipo": "futbol",
-      "inicio": "2026-11-21T14:30:00Z",
-      "fin": "2026-11-21T16:45:00Z",
-      "canales": [
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Bayer Leverkusen",
-        "Paderborn"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-21-borussia-monchengladbach-vs-borussia-dortmund",
-      "titulo": "Borussia Mönchengladbach vs Borussia Dortmund",
-      "competencia": "Bundesliga",
-      "tipo": "futbol",
-      "inicio": "2026-11-21T14:30:00Z",
-      "fin": "2026-11-21T16:45:00Z",
-      "canales": [
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Borussia Mönchengladbach",
-        "Borussia Dortmund"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-21-eintracht-frankfurt-vs-hoffenheim",
-      "titulo": "Eintracht Frankfurt vs Hoffenheim",
-      "competencia": "Bundesliga",
-      "tipo": "futbol",
-      "inicio": "2026-11-21T14:30:00Z",
-      "fin": "2026-11-21T16:45:00Z",
-      "canales": [
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Eintracht Frankfurt",
-        "Hoffenheim"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-21-elversberg-vs-freiburg",
-      "titulo": "Elversberg vs Freiburg",
-      "competencia": "Bundesliga",
-      "tipo": "futbol",
-      "inicio": "2026-11-21T14:30:00Z",
-      "fin": "2026-11-21T16:45:00Z",
-      "canales": [
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Elversberg",
-        "Freiburg"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-21-union-berlin-vs-rb-leipzig",
-      "titulo": "Union Berlin vs RB Leipzig",
-      "competencia": "Bundesliga",
-      "tipo": "futbol",
-      "inicio": "2026-11-21T14:30:00Z",
-      "fin": "2026-11-21T16:45:00Z",
-      "canales": [
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Union Berlin",
-        "RB Leipzig"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-21-aston-villa-vs-sunderland",
-      "titulo": "Aston Villa vs Sunderland",
-      "competencia": "Premier League",
-      "tipo": "futbol",
-      "inicio": "2026-11-21T15:00:00Z",
-      "fin": "2026-11-21T17:15:00Z",
-      "canales": [
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Aston Villa",
-        "Sunderland"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-21-bournemouth-vs-nottingham-forest",
-      "titulo": "Bournemouth vs Nottingham Forest",
-      "competencia": "Premier League",
-      "tipo": "futbol",
-      "inicio": "2026-11-21T15:00:00Z",
-      "fin": "2026-11-21T17:15:00Z",
-      "canales": [
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Bournemouth",
-        "Nottingham Forest"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-21-brasil-vs-irlanda-sub-17",
-      "titulo": "Brasil vs Irlanda (Sub 17)",
-      "competencia": "Mundial Sub 17 - Fase de grupos",
-      "tipo": "futbol",
-      "inicio": "2026-11-21T15:00:00Z",
-      "fin": "2026-11-21T17:15:00Z",
-      "canales": [
-        "DSports"
-      ],
-      "palabras": [
-        "Brasil",
-        "Irlanda"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-21-chelsea-vs-leeds-united",
-      "titulo": "Chelsea vs Leeds United",
-      "competencia": "Premier League",
-      "tipo": "futbol",
-      "inicio": "2026-11-21T15:00:00Z",
-      "fin": "2026-11-21T17:15:00Z",
-      "canales": [
-        "ESPN",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Chelsea",
-        "Leeds United"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-21-coquimbo-unido-vs-everton",
-      "titulo": "Coquimbo Unido vs Everton",
-      "competencia": "Liga de Primera de Chile",
-      "tipo": "futbol",
-      "inicio": "2026-11-21T15:00:00Z",
-      "fin": "2026-11-21T17:15:00Z",
-      "canales": [
-        "TNT Sports Chile"
-      ],
-      "palabras": [
-        "Coquimbo Unido",
-        "Everton"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-21-coventry-vs-crystal-palace",
-      "titulo": "Coventry vs Crystal Palace",
-      "competencia": "Premier League",
-      "tipo": "futbol",
-      "inicio": "2026-11-21T15:00:00Z",
-      "fin": "2026-11-21T17:15:00Z",
-      "canales": [
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Coventry",
-        "Crystal Palace"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-21-gp-de-portugal-motogp-sprint",
-      "titulo": "GP de Portugal - MotoGP Sprint",
-      "competencia": "MotoGP",
-      "tipo": "automovilismo",
-      "inicio": "2026-11-21T15:00:00Z",
-      "fin": "2026-11-21T16:00:00Z",
-      "canales": [
-        "ESPN 4",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Portugal",
-        "MotoGP"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-21-tottenham-vs-ipswich",
-      "titulo": "Tottenham vs Ipswich",
-      "competencia": "Premier League",
-      "tipo": "futbol",
-      "inicio": "2026-11-21T15:00:00Z",
-      "fin": "2026-11-21T17:15:00Z",
-      "canales": [
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Tottenham",
-        "Ipswich"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-21-rayo-vallecano-vs-valencia",
-      "titulo": "Rayo Vallecano vs Valencia",
-      "competencia": "LaLiga",
-      "tipo": "futbol",
-      "inicio": "2026-11-21T15:15:00Z",
-      "fin": "2026-11-21T17:30:00Z",
-      "canales": [
-        "DSports 2",
-        "DGO"
-      ],
-      "palabras": [
-        "Rayo Vallecano",
-        "Valencia"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-21-chile-vs-argelia-sub-17",
-      "titulo": "Chile vs Argelia (Sub 17)",
-      "competencia": "Mundial Sub 17 - Fase de grupos",
-      "tipo": "futbol",
-      "inicio": "2026-11-21T15:30:00Z",
-      "fin": "2026-11-21T17:45:00Z",
-      "canales": [
-        "DSports"
-      ],
-      "palabras": [
-        "Chile",
+        "Venezuela",
         "Argelia"
       ],
       "destacado": false
     },
     {
-      "id": "2026-11-21-niza-vs-paris-saint-germain",
-      "titulo": "Niza vs Paris Saint-Germain",
-      "competencia": "Ligue 1",
+      "id": "2026-12-01-holstein-kiel-vs-colonia",
+      "titulo": "Holstein Kiel vs Colonia",
+      "competencia": "Copa de Alemania",
       "tipo": "futbol",
-      "inicio": "2026-11-21T16:15:00Z",
-      "fin": "2026-11-21T18:30:00Z",
+      "inicio": "2026-12-01T17:00:00Z",
+      "fin": "2026-12-01T19:15:00Z",
       "canales": [
-        "ESPN 4",
-        "Disney+ Premium"
+        "DSports+",
+        "DGO"
       ],
       "palabras": [
-        "Niza",
-        "Paris Saint-Germain"
+        "Holstein Kiel",
+        "Colonia"
       ],
       "destacado": false
     },
     {
-      "id": "2026-11-21-parma-vs-roma",
-      "titulo": "Parma vs Roma",
-      "competencia": "Serie A",
+      "id": "2026-12-01-stuttgart-vs-dynamo-dresden",
+      "titulo": "Stuttgart vs Dynamo Dresden",
+      "competencia": "Copa de Alemania",
       "tipo": "futbol",
-      "inicio": "2026-11-21T17:00:00Z",
-      "fin": "2026-11-21T19:15:00Z",
-      "canales": [
-        "ESPN 2",
-        "ESPN",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Parma",
-        "Roma"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-21-newcastle-vs-arsenal",
-      "titulo": "Newcastle vs Arsenal",
-      "competencia": "Premier League",
-      "tipo": "futbol",
-      "inicio": "2026-11-21T17:30:00Z",
-      "fin": "2026-11-21T19:45:00Z",
-      "canales": [
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Newcastle",
-        "Arsenal"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-21-schalke-04-vs-stuttgart",
-      "titulo": "Schalke 04 vs Stuttgart",
-      "competencia": "Bundesliga",
-      "tipo": "futbol",
-      "inicio": "2026-11-21T17:30:00Z",
-      "fin": "2026-11-21T19:45:00Z",
-      "canales": [
-        "ESPN 3",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Schalke 04",
-        "Stuttgart"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-21-sevilla-vs-real-betis",
-      "titulo": "Sevilla vs Real Betis",
-      "competencia": "LaLiga",
-      "tipo": "futbol",
-      "inicio": "2026-11-21T17:30:00Z",
-      "fin": "2026-11-21T19:45:00Z",
+      "inicio": "2026-12-01T17:00:00Z",
+      "fin": "2026-12-01T19:15:00Z",
       "canales": [
         "DSports 2",
         "DGO"
       ],
       "palabras": [
-        "Sevilla",
-        "Real Betis"
+        "Stuttgart",
+        "Dynamo Dresden"
       ],
       "destacado": false
     },
     {
-      "id": "2026-11-21-defensa-y-justicia-vs-barracas-central",
-      "titulo": "Defensa y Justicia vs Barracas Central",
-      "competencia": "Liga Profesional - Torneo Clausura",
+      "id": "2026-12-01-bayern-munich-vs-hertha-berlin",
+      "titulo": "Bayern Múnich vs Hertha Berlín",
+      "competencia": "Copa de Alemania",
       "tipo": "futbol",
-      "inicio": "2026-11-21T18:00:00Z",
-      "fin": "2026-11-21T20:15:00Z",
+      "inicio": "2026-12-01T19:45:00Z",
+      "fin": "2026-12-01T22:00:00Z",
       "canales": [
-        "ESPN Premium"
+        "DSports 2",
+        "DGO"
       ],
       "palabras": [
-        "Defensa y Justicia",
-        "Barracas Central"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-21-ufc-fight-night-prochazka-vs-stirling",
-      "titulo": "UFC Fight Night: Prochazka vs Stirling",
-      "competencia": "UFC Fight Night",
-      "tipo": "mma",
-      "inicio": "2026-11-21T18:00:00Z",
-      "fin": "2026-11-21T21:00:00Z",
-      "canales": [
-        "Paramount+"
-      ],
-      "palabras": [
-        "Prochazka",
-        "Stirling"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-21-finales-atp-de-turin-semifinal-2",
-      "titulo": "Finales ATP de Turín - Semifinal 2",
-      "competencia": "Finales ATP 2026",
-      "tipo": "tenis",
-      "inicio": "2026-11-21T19:30:00Z",
-      "fin": "2026-11-21T22:30:00Z",
-      "canales": [
-        "ESPN 4",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "ATP",
-        "Turín"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-21-estrasburgo-vs-brest",
-      "titulo": "Estrasburgo vs Brest",
-      "competencia": "Ligue 1",
-      "tipo": "futbol",
-      "inicio": "2026-11-21T19:45:00Z",
-      "fin": "2026-11-21T22:00:00Z",
-      "canales": [
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Estrasburgo",
-        "Brest"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-21-lens-vs-toulouse",
-      "titulo": "Lens vs Toulouse",
-      "competencia": "Ligue 1",
-      "tipo": "futbol",
-      "inicio": "2026-11-21T19:45:00Z",
-      "fin": "2026-11-21T22:00:00Z",
-      "canales": [
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Lens",
-        "Toulouse"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-21-lille-vs-lyon",
-      "titulo": "Lille vs Lyon",
-      "competencia": "Ligue 1",
-      "tipo": "futbol",
-      "inicio": "2026-11-21T19:45:00Z",
-      "fin": "2026-11-21T22:00:00Z",
-      "canales": [
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Lille",
-        "Lyon"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-21-monaco-vs-auxerre",
-      "titulo": "Mónaco vs Auxerre",
-      "competencia": "Ligue 1",
-      "tipo": "futbol",
-      "inicio": "2026-11-21T19:45:00Z",
-      "fin": "2026-11-21T22:00:00Z",
-      "canales": [
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Mónaco",
-        "Auxerre"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-21-napoli-vs-torino",
-      "titulo": "Napoli vs Torino",
-      "competencia": "Serie A",
-      "tipo": "futbol",
-      "inicio": "2026-11-21T19:45:00Z",
-      "fin": "2026-11-21T22:00:00Z",
-      "canales": [
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Napoli",
-        "Torino"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-21-argentinos-juniors-vs-independiente",
-      "titulo": "Argentinos Juniors vs Independiente",
-      "competencia": "Liga Profesional - Torneo Clausura",
-      "tipo": "futbol",
-      "inicio": "2026-11-21T20:00:00Z",
-      "fin": "2026-11-21T22:15:00Z",
-      "canales": [
-        "TNT Sports",
-        "TNT Sports Premium"
-      ],
-      "palabras": [
-        "Argentinos Juniors",
-        "Independiente"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-21-ciudad-de-bolivar-vs-atlanta",
-      "titulo": "Ciudad de Bolívar vs Atlanta",
-      "competencia": "Primera Nacional - Reducido",
-      "tipo": "futbol",
-      "inicio": "2026-11-21T20:00:00Z",
-      "fin": "2026-11-21T22:15:00Z",
-      "canales": [
-        "LPF Play"
-      ],
-      "palabras": [
-        "Bolívar",
-        "Atlanta"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-21-real-madrid-vs-celta",
-      "titulo": "Real Madrid vs Celta",
-      "competencia": "LaLiga",
-      "tipo": "futbol",
-      "inicio": "2026-11-21T20:00:00Z",
-      "fin": "2026-11-21T22:15:00Z",
-      "canales": [
-        "ESPN 3",
-        "ESPN",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Real Madrid",
-        "Celta"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-21-francia-vs-argentina-los-pumas",
-      "titulo": "Francia vs Argentina - Los Pumas",
-      "competencia": "Nations Championship",
-      "tipo": "otros",
-      "inicio": "2026-11-21T20:10:00Z",
-      "fin": "2026-11-21T22:10:00Z",
-      "canales": [
-        "ESPN 2",
-        "ESPN 5",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Francia",
-        "Argentina"
+        "Bayern Múnich",
+        "Hertha Berlín"
       ],
       "destacado": true,
-      "imagen": "imagenes/biblioteca/rugby-pelota-cesped.jpg"
+      "imagen": "imagenes/biblioteca/estadio-munich-noche.jpg"
     },
     {
-      "id": "2026-11-21-colon-vs-deportivo-moron",
-      "titulo": "Colón vs Deportivo Morón",
-      "competencia": "Primera Nacional - Reducido",
+      "id": "2026-12-01-borussia-monchengladbach-vs-darmstadt-98",
+      "titulo": "Borussia Mönchengladbach vs Darmstadt 98",
+      "competencia": "Copa de Alemania",
       "tipo": "futbol",
-      "inicio": "2026-11-21T20:30:00Z",
-      "fin": "2026-11-21T22:45:00Z",
+      "inicio": "2026-12-01T19:45:00Z",
+      "fin": "2026-12-01T22:00:00Z",
       "canales": [
-        "LPF Play"
+        "DSports+",
+        "DGO"
       ],
       "palabras": [
-        "Colón",
-        "Morón"
+        "Borussia Mönchengladbach",
+        "Darmstadt 98"
       ],
       "destacado": false
     },
     {
-      "id": "2026-11-21-o-higgins-vs-universidad-de-chile",
-      "titulo": "O'Higgins vs Universidad de Chile",
-      "competencia": "Liga de Primera de Chile",
+      "id": "2026-12-01-coventry-vs-ipswich",
+      "titulo": "Coventry vs Ipswich",
+      "competencia": "Premier League",
       "tipo": "futbol",
-      "inicio": "2026-11-21T21:00:00Z",
-      "fin": "2026-11-21T23:15:00Z",
-      "canales": [
-        "TNT Sports Chile"
-      ],
-      "palabras": [
-        "O'Higgins",
-        "Universidad de Chile"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-21-newman-vs-tala",
-      "titulo": "Newman vs Tala",
-      "competencia": "Nacional de Clubes - Rugby",
-      "tipo": "otros",
-      "inicio": "2026-11-21T22:10:00Z",
-      "fin": "2026-11-22T00:10:00Z",
+      "inicio": "2026-12-01T20:00:00Z",
+      "fin": "2026-12-01T22:15:00Z",
       "canales": [
         "ESPN 2",
+        "DGO",
         "Disney+ Premium"
       ],
       "palabras": [
-        "Newman",
-        "Tala"
+        "Coventry",
+        "Ipswich"
       ],
       "destacado": false
     },
     {
-      "id": "2026-11-21-boca-vs-atletico-mineiro",
-      "titulo": "Boca vs Atlético Mineiro",
-      "competencia": "Copa Sudamericana - Final",
+      "id": "2026-12-01-inter-vs-genoa",
+      "titulo": "Inter vs Genoa",
+      "competencia": "Copa Italia",
       "tipo": "futbol",
-      "inicio": "2026-11-21T22:30:00Z",
-      "fin": "2026-11-22T00:45:00Z",
+      "inicio": "2026-12-01T20:00:00Z",
+      "fin": "2026-12-01T22:15:00Z",
+      "canales": [
+        "DSports",
+        "DGO"
+      ],
+      "palabras": [
+        "Inter",
+        "Genoa"
+      ],
+      "destacado": true,
+      "imagen": "imagenes/biblioteca/estadio-milan-noche.jpg"
+    },
+    {
+      "id": "2026-12-02-bayer-leverkusen-vs-rb-leipzig",
+      "titulo": "Bayer Leverkusen vs RB Leipzig",
+      "competencia": "Copa de Alemania",
+      "tipo": "futbol",
+      "inicio": "2026-12-02T17:00:00Z",
+      "fin": "2026-12-02T19:15:00Z",
+      "canales": [
+        "DSports",
+        "DGO"
+      ],
+      "palabras": [
+        "Bayer Leverkusen",
+        "RB Leipzig"
+      ],
+      "destacado": false
+    },
+    {
+      "id": "2026-12-02-kaiserslautern-vs-friburgo",
+      "titulo": "Kaiserslautern vs Friburgo",
+      "competencia": "Copa de Alemania",
+      "tipo": "futbol",
+      "inicio": "2026-12-02T17:00:00Z",
+      "fin": "2026-12-02T19:15:00Z",
+      "canales": [
+        "DSports 2",
+        "DGO"
+      ],
+      "palabras": [
+        "Kaiserslautern",
+        "Friburgo"
+      ],
+      "destacado": false
+    },
+    {
+      "id": "2026-12-02-real-sociedad-vs-real-madrid",
+      "titulo": "Real Sociedad vs Real Madrid",
+      "competencia": "LaLiga",
+      "tipo": "futbol",
+      "inicio": "2026-12-02T18:00:00Z",
+      "fin": "2026-12-02T20:15:00Z",
       "canales": [
         "ESPN",
-        "DSports",
         "Disney+ Premium",
         "DGO"
       ],
       "palabras": [
-        "Boca",
-        "Atlético Mineiro"
+        "Real Sociedad",
+        "Real Madrid"
       ],
       "destacado": true,
       "imagen": "imagenes/biblioteca/estadio-futbol-tribunas.jpg"
     },
     {
-      "id": "2026-11-21-inter-miami-vs-columbus-crew",
-      "titulo": "Inter Miami vs Columbus Crew",
-      "competencia": "MLS - Playoffs",
+      "id": "2026-12-02-chelsea-vs-crystal-palace",
+      "titulo": "Chelsea vs Crystal Palace",
+      "competencia": "Premier League",
       "tipo": "futbol",
-      "inicio": "2026-11-21T23:00:00Z",
-      "fin": "2026-11-22T01:15:00Z",
+      "inicio": "2026-12-02T19:30:00Z",
+      "fin": "2026-12-02T21:45:00Z",
       "canales": [
-        "Apple TV"
-      ],
-      "palabras": [
-        "Inter Miami",
-        "Columbus"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-21-universidad-de-concepcion-vs-nublense",
-      "titulo": "Universidad de Concepción vs Ñublense",
-      "competencia": "Liga de Primera de Chile",
-      "tipo": "futbol",
-      "inicio": "2026-11-21T23:30:00Z",
-      "fin": "2026-11-22T01:45:00Z",
-      "canales": [
-        "TNT Sports Chile"
-      ],
-      "palabras": [
-        "Universidad de Concepción",
-        "Ñublense"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-21-gimnasia-de-jujuy-vs-deportivo-madryn",
-      "titulo": "Gimnasia de Jujuy vs Deportivo Madryn",
-      "competencia": "Primera Nacional - Reducido",
-      "tipo": "futbol",
-      "inicio": "2026-11-22T00:30:00Z",
-      "fin": "2026-11-22T02:45:00Z",
-      "canales": [
-        "LPF Play"
-      ],
-      "palabras": [
-        "Gimnasia",
-        "Madryn"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-22-gp-de-las-vegas-carrera",
-      "titulo": "GP de Las Vegas - Carrera",
-      "competencia": "Fórmula 1",
-      "tipo": "automovilismo",
-      "inicio": "2026-11-22T04:00:00Z",
-      "fin": "2026-11-22T06:00:00Z",
-      "canales": [
-        "ESPN 2",
+        "ESPN 3",
+        "DGO",
         "Disney+ Premium"
       ],
       "palabras": [
-        "Las Vegas",
-        "F1"
+        "Chelsea",
+        "Crystal Palace"
       ],
       "destacado": false
     },
     {
-      "id": "2026-11-22-juventus-vs-venezia",
-      "titulo": "Juventus vs Venezia",
-      "competencia": "Serie A",
+      "id": "2026-12-02-liverpool-vs-sunderland",
+      "titulo": "Liverpool vs Sunderland",
+      "competencia": "Premier League",
       "tipo": "futbol",
-      "inicio": "2026-11-22T11:30:00Z",
-      "fin": "2026-11-22T13:45:00Z",
+      "inicio": "2026-12-02T19:30:00Z",
+      "fin": "2026-12-02T21:45:00Z",
       "canales": [
         "ESPN 2",
+        "Disney+ Premium",
+        "DGO"
+      ],
+      "palabras": [
+        "Liverpool",
+        "Sunderland"
+      ],
+      "destacado": true,
+      "imagen": "imagenes/biblioteca/estadio-futbol-reflectores.jpg"
+    },
+    {
+      "id": "2026-12-02-eintracht-frankfurt-vs-borussia-dortmund",
+      "titulo": "Eintracht Frankfurt vs Borussia Dortmund",
+      "competencia": "Copa de Alemania",
+      "tipo": "futbol",
+      "inicio": "2026-12-02T19:45:00Z",
+      "fin": "2026-12-02T22:00:00Z",
+      "canales": [
+        "DSports+",
+        "DGO"
+      ],
+      "palabras": [
+        "Eintracht Frankfurt",
+        "Borussia Dortmund"
+      ],
+      "destacado": false
+    },
+    {
+      "id": "2026-12-02-como-vs-cremonese",
+      "titulo": "Como vs Cremonese",
+      "competencia": "Copa Italia",
+      "tipo": "futbol",
+      "inicio": "2026-12-02T20:00:00Z",
+      "fin": "2026-12-02T22:15:00Z",
+      "canales": [
+        "DSports 2",
+        "DGO"
+      ],
+      "palabras": [
+        "Como",
+        "Cremonese"
+      ],
+      "destacado": false
+    },
+    {
+      "id": "2026-12-02-brentford-vs-arsenal",
+      "titulo": "Brentford vs Arsenal",
+      "competencia": "Premier League",
+      "tipo": "futbol",
+      "inicio": "2026-12-02T20:15:00Z",
+      "fin": "2026-12-02T22:30:00Z",
+      "canales": [
         "ESPN",
+        "DGO",
         "Disney+ Premium"
       ],
       "palabras": [
-        "Juventus",
-        "Venezia"
+        "Brentford",
+        "Arsenal"
       ],
       "destacado": false
     },
     {
-      "id": "2026-11-22-barcelona-vs-villarreal",
-      "titulo": "Barcelona vs Villarreal",
+      "id": "2026-12-02-barcelona-vs-atletico-de-madrid",
+      "titulo": "Barcelona vs Atlético de Madrid",
       "competencia": "LaLiga",
       "tipo": "futbol",
-      "inicio": "2026-11-22T13:00:00Z",
-      "fin": "2026-11-22T15:15:00Z",
+      "inicio": "2026-12-02T20:30:00Z",
+      "fin": "2026-12-02T22:45:00Z",
       "canales": [
         "DSports",
         "DGO"
       ],
       "palabras": [
         "Barcelona",
-        "Villarreal"
+        "Atlético de Madrid"
       ],
       "destacado": true,
       "imagen": "imagenes/biblioteca/estadio-camp-nou-panoramica.jpg"
     },
     {
-      "id": "2026-11-22-ecuador-vs-uganda-sub-17",
-      "titulo": "Ecuador vs Uganda (Sub 17)",
-      "competencia": "Mundial Sub 17 - Fase de grupos",
-      "tipo": "futbol",
-      "inicio": "2026-11-22T13:00:00Z",
-      "fin": "2026-11-22T15:15:00Z",
-      "canales": [
-        "DSports"
-      ],
-      "palabras": [
-        "Ecuador",
-        "Uganda"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-22-gp-de-portugal-motogp-carrera",
-      "titulo": "GP de Portugal - MotoGP Carrera",
-      "competencia": "MotoGP",
-      "tipo": "automovilismo",
-      "inicio": "2026-11-22T13:00:00Z",
-      "fin": "2026-11-22T14:00:00Z",
-      "canales": [
-        "ESPN 3",
-        "ESPN 2",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Portugal",
-        "MotoGP"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-22-bologna-vs-udinese",
-      "titulo": "Bologna vs Udinese",
-      "competencia": "Serie A",
-      "tipo": "futbol",
-      "inicio": "2026-11-22T14:00:00Z",
-      "fin": "2026-11-22T16:15:00Z",
-      "canales": [
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Bologna",
-        "Udinese"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-22-hull-city-vs-brighton",
-      "titulo": "Hull City vs Brighton",
-      "competencia": "Premier League",
-      "tipo": "futbol",
-      "inicio": "2026-11-22T14:00:00Z",
-      "fin": "2026-11-22T16:15:00Z",
-      "canales": [
-        "ESPN 2",
-        "ESPN",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Hull City",
-        "Brighton"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-22-paris-fc-vs-angers",
-      "titulo": "Paris FC vs Angers",
-      "competencia": "Ligue 1",
-      "tipo": "futbol",
-      "inicio": "2026-11-22T14:00:00Z",
-      "fin": "2026-11-22T16:15:00Z",
-      "canales": [
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Paris FC",
-        "Angers"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-22-sassuolo-vs-genoa",
-      "titulo": "Sassuolo vs Genoa",
-      "competencia": "Serie A",
-      "tipo": "futbol",
-      "inicio": "2026-11-22T14:00:00Z",
-      "fin": "2026-11-22T16:15:00Z",
-      "canales": [
-        "ESPN 4",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Sassuolo",
-        "Genoa"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-22-augsburgo-vs-mainz",
-      "titulo": "Augsburgo vs Mainz",
-      "competencia": "Bundesliga",
-      "tipo": "futbol",
-      "inicio": "2026-11-22T14:30:00Z",
-      "fin": "2026-11-22T16:45:00Z",
-      "canales": [
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Augsburgo",
-        "Mainz"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-22-huachipato-vs-deportes-concepcion",
-      "titulo": "Huachipato vs Deportes Concepción",
-      "competencia": "Liga de Primera de Chile",
-      "tipo": "futbol",
-      "inicio": "2026-11-22T15:00:00Z",
-      "fin": "2026-11-22T17:15:00Z",
-      "canales": [
-        "TNT Sports Chile"
-      ],
-      "palabras": [
-        "Huachipato",
-        "Deportes Concepción"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-22-racing-de-santander-vs-real-sociedad",
-      "titulo": "Racing de Santander vs Real Sociedad",
-      "competencia": "LaLiga",
-      "tipo": "futbol",
-      "inicio": "2026-11-22T15:15:00Z",
-      "fin": "2026-11-22T17:30:00Z",
-      "canales": [
-        "ESPN 3",
-        "ESPN 2",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Racing de Santander",
-        "Real Sociedad"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-22-argentina-vs-mozambique-sub-17",
-      "titulo": "Argentina vs Mozambique (Sub 17)",
-      "competencia": "Mundial Sub 17 - Fase de grupos",
-      "tipo": "futbol",
-      "inicio": "2026-11-22T15:30:00Z",
-      "fin": "2026-11-22T17:45:00Z",
-      "canales": [
-        "TyC Sports 2",
-        "DSports",
-        "TV Pública"
-      ],
-      "palabras": [
-        "Argentina",
-        "Mozambique"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-22-uruguay-vs-haiti-sub-17",
-      "titulo": "Uruguay vs Haití (Sub 17)",
-      "competencia": "Mundial Sub 17 - Fase de grupos",
-      "tipo": "futbol",
-      "inicio": "2026-11-22T15:30:00Z",
-      "fin": "2026-11-22T17:45:00Z",
-      "canales": [
-        "DSports"
-      ],
-      "palabras": [
-        "Uruguay",
-        "Haití"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-22-lorient-vs-rennes",
-      "titulo": "Lorient vs Rennes",
-      "competencia": "Ligue 1",
-      "tipo": "futbol",
-      "inicio": "2026-11-22T16:15:00Z",
-      "fin": "2026-11-22T18:30:00Z",
-      "canales": [
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Lorient",
-        "Rennes"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-22-liverpool-vs-manchester-united",
-      "titulo": "Liverpool vs Manchester United",
-      "competencia": "Premier League",
-      "tipo": "futbol",
-      "inicio": "2026-11-22T16:30:00Z",
-      "fin": "2026-11-22T18:45:00Z",
-      "canales": [
-        "ESPN",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Liverpool",
-        "Manchester United"
-      ],
-      "destacado": true,
-      "imagen": "imagenes/biblioteca/estadio-brighton-noche.jpg"
-    },
-    {
-      "id": "2026-11-22-werder-bremen-vs-hamburgo",
-      "titulo": "Werder Bremen vs Hamburgo",
-      "competencia": "Bundesliga",
-      "tipo": "futbol",
-      "inicio": "2026-11-22T16:30:00Z",
-      "fin": "2026-11-22T18:45:00Z",
-      "canales": [
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Werder Bremen",
-        "Hamburgo"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-22-finales-atp-de-turin-final",
-      "titulo": "Finales ATP de Turín - Final",
-      "competencia": "Finales ATP 2026",
-      "tipo": "tenis",
-      "inicio": "2026-11-22T17:00:00Z",
-      "fin": "2026-11-22T20:00:00Z",
-      "canales": [
-        "ESPN 2",
-        "ESPN 3",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "ATP",
-        "Turín"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-22-milan-vs-frosinone",
-      "titulo": "Milan vs Frosinone",
-      "competencia": "Serie A",
-      "tipo": "futbol",
-      "inicio": "2026-11-22T17:00:00Z",
-      "fin": "2026-11-22T19:15:00Z",
-      "canales": [
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Milan",
-        "Frosinone"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-22-osasuna-vs-malaga",
-      "titulo": "Osasuna vs Málaga",
-      "competencia": "LaLiga",
-      "tipo": "futbol",
-      "inicio": "2026-11-22T17:30:00Z",
-      "fin": "2026-11-22T19:45:00Z",
-      "canales": [
-        "ESPN 3",
-        "ESPN 2",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Osasuna",
-        "Málaga"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-22-rosario-central-vs-gimnasia-de-mendoza",
-      "titulo": "Rosario Central vs Gimnasia de Mendoza",
-      "competencia": "Liga Profesional - Torneo Clausura",
-      "tipo": "futbol",
-      "inicio": "2026-11-22T19:00:00Z",
-      "fin": "2026-11-22T21:15:00Z",
-      "canales": [
-        "ESPN Premium"
-      ],
-      "palabras": [
-        "Rosario Central",
-        "Gimnasia de Mendoza"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-22-atalanta-vs-inter",
-      "titulo": "Atalanta vs Inter",
-      "competencia": "Serie A",
-      "tipo": "futbol",
-      "inicio": "2026-11-22T19:45:00Z",
-      "fin": "2026-11-22T22:00:00Z",
-      "canales": [
-        "ESPN 2",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Atalanta",
-        "Inter"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-22-marsella-vs-le-mans",
-      "titulo": "Marsella vs Le Mans",
-      "competencia": "Ligue 1",
-      "tipo": "futbol",
-      "inicio": "2026-11-22T19:45:00Z",
-      "fin": "2026-11-22T22:00:00Z",
-      "canales": [
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Marsella",
-        "Le Mans"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-22-getafe-vs-atletico-de-madrid",
-      "titulo": "Getafe vs Atlético de Madrid",
-      "competencia": "LaLiga",
-      "tipo": "futbol",
-      "inicio": "2026-11-22T20:00:00Z",
-      "fin": "2026-11-22T22:15:00Z",
-      "canales": [
-        "ESPN",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Getafe",
-        "Atlético de Madrid"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-22-colo-colo-vs-universidad-catolica",
-      "titulo": "Colo Colo vs Universidad Católica",
-      "competencia": "Liga de Primera de Chile",
-      "tipo": "futbol",
-      "inicio": "2026-11-22T21:00:00Z",
-      "fin": "2026-11-22T23:15:00Z",
-      "canales": [
-        "TNT Sports Chile"
-      ],
-      "palabras": [
-        "Colo Colo",
-        "Universidad Católica"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-22-river-vs-lanus",
-      "titulo": "River vs Lanús",
-      "competencia": "Liga Profesional - Torneo Clausura",
-      "tipo": "futbol",
-      "inicio": "2026-11-22T22:00:00Z",
-      "fin": "2026-11-23T00:15:00Z",
-      "canales": [
-        "TNT Sports",
-        "TNT Sports Premium",
-        "ESPN",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "River",
-        "Lanús"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-22-deportes-limache-vs-deportes-la-serena",
-      "titulo": "Deportes Limache vs Deportes La Serena",
-      "competencia": "Liga de Primera de Chile",
-      "tipo": "futbol",
-      "inicio": "2026-11-22T23:30:00Z",
-      "fin": "2026-11-23T01:45:00Z",
-      "canales": [
-        "TNT Sports Chile"
-      ],
-      "palabras": [
-        "Deportes Limache",
-        "Deportes La Serena"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-22-gimnasia-y-tiro-vs-tristan-suarez",
-      "titulo": "Gimnasia y Tiro vs Tristán Suárez",
+      "id": "2026-12-02-deportivo-madryn-vs-atlanta",
+      "titulo": "Deportivo Madryn vs Atlanta",
       "competencia": "Primera Nacional - Reducido",
       "tipo": "futbol",
-      "inicio": "2026-11-23T00:00:00Z",
-      "fin": "2026-11-23T02:15:00Z",
+      "inicio": "2026-12-02T22:00:00Z",
+      "fin": "2026-12-03T00:15:00Z",
       "canales": [
         "LPF Play"
       ],
       "palabras": [
-        "Gimnasia",
-        "Tristán Suárez"
+        "Deportivo Madryn",
+        "Atlanta"
       ],
       "destacado": false
     },
     {
-      "id": "2026-11-22-instituto-vs-huracan",
-      "titulo": "Instituto vs Huracán",
-      "competencia": "Liga Profesional - Torneo Clausura",
+      "id": "2026-12-02-boca-vs-platense",
+      "titulo": "Boca vs Platense",
+      "competencia": "Copa Argentina - Final",
       "tipo": "futbol",
-      "inicio": "2026-11-23T01:00:00Z",
-      "fin": "2026-11-23T03:15:00Z",
+      "inicio": "2026-12-02T23:00:00Z",
+      "fin": "2026-12-03T01:15:00Z",
       "canales": [
-        "ESPN Premium"
+        "TyC Sports"
       ],
       "palabras": [
-        "Instituto",
-        "Huracán"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-23-monza-vs-fiorentina",
-      "titulo": "Monza vs Fiorentina",
-      "competencia": "Serie A",
-      "tipo": "futbol",
-      "inicio": "2026-11-23T19:45:00Z",
-      "fin": "2026-11-23T22:00:00Z",
-      "canales": [
-        "ESPN 4",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Monza",
-        "Fiorentina"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-23-brentford-vs-everton",
-      "titulo": "Brentford vs Everton",
-      "competencia": "Premier League",
-      "tipo": "futbol",
-      "inicio": "2026-11-23T20:00:00Z",
-      "fin": "2026-11-23T22:15:00Z",
-      "canales": [
-        "ESPN 3",
-        "ESPN",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Brentford",
-        "Everton"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-23-gimnasia-de-la-plata-vs-newell-s",
-      "titulo": "Gimnasia de La Plata vs Newell's",
-      "competencia": "Liga Profesional - Torneo Clausura",
-      "tipo": "futbol",
-      "inicio": "2026-11-23T20:00:00Z",
-      "fin": "2026-11-23T22:15:00Z",
-      "canales": [
-        "TNT Sports"
-      ],
-      "palabras": [
-        "Gimnasia",
-        "Newell"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-24-bodo-glimt-vs-lask-linz",
-      "titulo": "Bodo/Glimt vs LASK Linz",
-      "competencia": "Champions League",
-      "tipo": "futbol",
-      "inicio": "2026-11-24T17:45:00Z",
-      "fin": "2026-11-24T20:00:00Z",
-      "canales": [
-        "ESPN 2",
-        "ESPN",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Bodo/Glimt",
-        "LASK Linz"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-24-galatasaray-vs-aston-villa",
-      "titulo": "Galatasaray vs Aston Villa",
-      "competencia": "Champions League",
-      "tipo": "futbol",
-      "inicio": "2026-11-24T17:45:00Z",
-      "fin": "2026-11-24T20:00:00Z",
-      "canales": [
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Galatasaray",
-        "Aston Villa"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-24-arsenal-vs-borussia-dortmund",
-      "titulo": "Arsenal vs Borussia Dortmund",
-      "competencia": "Champions League",
-      "tipo": "futbol",
-      "inicio": "2026-11-24T20:00:00Z",
-      "fin": "2026-11-24T22:15:00Z",
-      "canales": [
-        "ESPN 2",
-        "ESPN 3",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Arsenal",
-        "Borussia Dortmund"
-      ],
-      "destacado": true,
-      "imagen": "imagenes/biblioteca/estadio-stuttgart-noche.jpg"
-    },
-    {
-      "id": "2026-11-24-como-vs-aek-atenas",
-      "titulo": "Como vs AEK Atenas",
-      "competencia": "Champions League",
-      "tipo": "futbol",
-      "inicio": "2026-11-24T20:00:00Z",
-      "fin": "2026-11-24T22:15:00Z",
-      "canales": [
-        "ESPN 3",
-        "ESPN 2",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Como",
-        "AEK Atenas"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-24-feyenoord-vs-porto",
-      "titulo": "Feyenoord vs Porto",
-      "competencia": "Champions League",
-      "tipo": "futbol",
-      "inicio": "2026-11-24T20:00:00Z",
-      "fin": "2026-11-24T22:15:00Z",
-      "canales": [
-        "ESPN 7",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Feyenoord",
-        "Porto"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-24-manchester-city-vs-napoli",
-      "titulo": "Manchester City vs Napoli",
-      "competencia": "Champions League",
-      "tipo": "futbol",
-      "inicio": "2026-11-24T20:00:00Z",
-      "fin": "2026-11-24T22:15:00Z",
-      "canales": [
-        "ESPN",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Manchester City",
-        "Napoli"
+        "Boca",
+        "Platense"
       ],
       "destacado": true,
       "imagen": "imagenes/biblioteca/estadio-futbol-reflectores.jpg"
     },
     {
-      "id": "2026-11-24-rb-leipzig-vs-lens",
-      "titulo": "RB Leipzig vs Lens",
-      "competencia": "Champions League",
+      "id": "2026-12-02-colon-vs-tristan-suarez",
+      "titulo": "Colón vs Tristán Suárez",
+      "competencia": "Primera Nacional - Reducido",
       "tipo": "futbol",
-      "inicio": "2026-11-24T20:00:00Z",
-      "fin": "2026-11-24T22:15:00Z",
+      "inicio": "2026-12-02T23:00:00Z",
+      "fin": "2026-12-03T01:15:00Z",
       "canales": [
-        "ESPN 6",
-        "Disney+ Premium"
+        "LPF Play"
       ],
       "palabras": [
-        "RB Leipzig",
-        "Lens"
+        "Colón",
+        "Tristán Suárez"
       ],
       "destacado": false
     },
     {
-      "id": "2026-11-24-real-madrid-vs-psv",
-      "titulo": "Real Madrid vs PSV",
-      "competencia": "Champions League",
-      "tipo": "futbol",
-      "inicio": "2026-11-24T20:00:00Z",
-      "fin": "2026-11-24T22:15:00Z",
+      "id": "2026-12-04-gp-de-abu-dhabi-practica-1",
+      "titulo": "GP de Abu Dhabi - Práctica 1",
+      "competencia": "Fórmula 1",
+      "tipo": "automovilismo",
+      "inicio": "2026-12-04T09:30:00Z",
+      "fin": "2026-12-04T10:30:00Z",
       "canales": [
-        "ESPN 5",
+        "Fox Sports",
         "Disney+ Premium"
       ],
       "palabras": [
-        "Real Madrid",
-        "PSV"
+        "Abu Dhabi",
+        "F1"
       ],
       "destacado": false
     },
     {
-      "id": "2026-11-24-slovan-bratislava-vs-real-betis",
-      "titulo": "Slovan Bratislava vs Real Betis",
-      "competencia": "Champions League",
-      "tipo": "futbol",
-      "inicio": "2026-11-24T20:00:00Z",
-      "fin": "2026-11-24T22:15:00Z",
+      "id": "2026-12-04-gp-de-abu-dhabi-practica-2",
+      "titulo": "GP de Abu Dhabi - Práctica 2",
+      "competencia": "Fórmula 1",
+      "tipo": "automovilismo",
+      "inicio": "2026-12-04T13:00:00Z",
+      "fin": "2026-12-04T14:00:00Z",
       "canales": [
-        "ESPN 4",
+        "Fox Sports",
         "Disney+ Premium"
       ],
       "palabras": [
-        "Slovan Bratislava",
-        "Real Betis"
+        "Abu Dhabi",
+        "F1"
       ],
       "destacado": false
     },
     {
-      "id": "2026-11-25-dinamarca-vs-argentina-sub-17",
-      "titulo": "Dinamarca vs Argentina (Sub 17)",
-      "competencia": "Mundial Sub 17",
+      "id": "2026-12-04-argentina-vs-uruguay-femenino",
+      "titulo": "Argentina vs Uruguay (Femenino)",
+      "competencia": "Amistoso internacional femenino",
       "tipo": "futbol",
-      "inicio": "2026-11-25T15:30:00Z",
-      "fin": "2026-11-25T17:45:00Z",
+      "inicio": "2026-12-04T22:00:00Z",
+      "fin": "2026-12-05T00:15:00Z",
       "canales": [
-        "TyC Sports",
-        "TV Pública",
-        "DSports"
+        "LPF Play"
       ],
       "palabras": [
-        "Dinamarca",
-        "Argentina"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-25-sabah-vs-barcelona",
-      "titulo": "Sabah vs Barcelona",
-      "competencia": "Champions League",
-      "tipo": "futbol",
-      "inicio": "2026-11-25T17:45:00Z",
-      "fin": "2026-11-25T20:00:00Z",
-      "canales": [
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Sabah",
-        "Barcelona"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-25-slavia-praga-vs-villarreal",
-      "titulo": "Slavia Praga vs Villarreal",
-      "competencia": "Champions League",
-      "tipo": "futbol",
-      "inicio": "2026-11-25T17:45:00Z",
-      "fin": "2026-11-25T20:00:00Z",
-      "canales": [
-        "ESPN 2",
-        "ESPN",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Slavia Praga",
-        "Villarreal"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-25-atletico-de-madrid-vs-viking",
-      "titulo": "Atlético de Madrid vs Viking",
-      "competencia": "Champions League",
-      "tipo": "futbol",
-      "inicio": "2026-11-25T20:00:00Z",
-      "fin": "2026-11-25T22:15:00Z",
-      "canales": [
-        "ESPN",
-        "ESPN 3",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Atlético de Madrid",
-        "Viking"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-25-brujas-vs-liverpool",
-      "titulo": "Brujas vs Liverpool",
-      "competencia": "Champions League",
-      "tipo": "futbol",
-      "inicio": "2026-11-25T20:00:00Z",
-      "fin": "2026-11-25T22:15:00Z",
-      "canales": [
-        "ESPN 2",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Brujas",
-        "Liverpool"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-25-inter-vs-stuttgart",
-      "titulo": "Inter vs Stuttgart",
-      "competencia": "Champions League",
-      "tipo": "futbol",
-      "inicio": "2026-11-25T20:00:00Z",
-      "fin": "2026-11-25T22:15:00Z",
-      "canales": [
-        "ESPN 4",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Inter",
-        "Stuttgart"
+        "Argentina",
+        "Uruguay"
       ],
       "destacado": true,
-      "imagen": "imagenes/biblioteca/estadio-milan-noche.jpg"
+      "imagen": "imagenes/biblioteca/estadio-futbol-tribunas.jpg"
     },
     {
-      "id": "2026-11-25-lille-vs-bayern-munich",
-      "titulo": "Lille vs Bayern Múnich",
-      "competencia": "Champions League",
-      "tipo": "futbol",
-      "inicio": "2026-11-25T20:00:00Z",
-      "fin": "2026-11-25T22:15:00Z",
-      "canales": [
-        "ESPN 3",
-        "ESPN 5",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Lille",
-        "Bayern Múnich"
-      ],
-      "destacado": true,
-      "imagen": "imagenes/biblioteca/estadio-munich-noche.jpg"
-    },
-    {
-      "id": "2026-11-25-psg-vs-roma",
-      "titulo": "PSG vs Roma",
-      "competencia": "Champions League",
-      "tipo": "futbol",
-      "inicio": "2026-11-25T20:00:00Z",
-      "fin": "2026-11-25T22:15:00Z",
-      "canales": [
-        "ESPN 2",
-        "ESPN",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "PSG",
-        "Roma"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-25-shakhtar-vs-fenerbahce",
-      "titulo": "Shakhtar vs Fenerbahce",
-      "competencia": "Champions League",
-      "tipo": "futbol",
-      "inicio": "2026-11-25T20:00:00Z",
-      "fin": "2026-11-25T22:15:00Z",
-      "canales": [
-        "ESPN 6",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Shakhtar",
-        "Fenerbahce"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-25-sporting-cp-vs-manchester-united",
-      "titulo": "Sporting CP vs Manchester United",
-      "competencia": "Champions League",
-      "tipo": "futbol",
-      "inicio": "2026-11-25T20:00:00Z",
-      "fin": "2026-11-25T22:15:00Z",
-      "canales": [
-        "ESPN 7",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Sporting CP",
-        "Manchester United"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-25-philadelphia-76ers-vs-miami-heat",
-      "titulo": "Philadelphia 76ers vs Miami Heat",
-      "competencia": "NBA",
-      "tipo": "basquet",
-      "inicio": "2026-11-25T22:00:00Z",
-      "fin": "2026-11-26T00:30:00Z",
-      "canales": [
-        "ESPN 2",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "76ers",
-        "Heat"
-      ],
-      "destacado": true,
-      "imagen": "imagenes/biblioteca/basquet-arena-interior.jpg"
-    },
-    {
-      "id": "2026-11-25-boca-vs-independiente-rivadavia",
-      "titulo": "Boca vs Independiente Rivadavia",
-      "competencia": "Liga Profesional - Torneo Clausura",
-      "tipo": "futbol",
-      "inicio": "2026-11-26T00:00:00Z",
-      "fin": "2026-11-26T02:15:00Z",
-      "canales": [
-        "ESPN Premium",
-        "ESPN 5",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Boca",
-        "Independiente Rivadavia"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-25-oklahoma-city-thunder-vs-minnesota-timberwolves",
-      "titulo": "Oklahoma City Thunder vs Minnesota Timberwolves",
-      "competencia": "NBA",
-      "tipo": "basquet",
-      "inicio": "2026-11-26T00:30:00Z",
-      "fin": "2026-11-26T03:00:00Z",
-      "canales": [
-        "ESPN 2",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Thunder",
-        "Timberwolves"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-26-portland-trail-blazers-vs-san-antonio-spurs",
-      "titulo": "Portland Trail Blazers vs San Antonio Spurs",
-      "competencia": "NBA",
-      "tipo": "basquet",
-      "inicio": "2026-11-26T03:00:00Z",
-      "fin": "2026-11-26T05:30:00Z",
-      "canales": [
-        "ESPN 2",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Blazers",
-        "Spurs"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-26-besiktas-vs-hapoel-beer-sheva",
-      "titulo": "Besiktas vs Hapoel Beer Sheva",
-      "competencia": "Europa League",
-      "tipo": "futbol",
-      "inicio": "2026-11-26T17:45:00Z",
-      "fin": "2026-11-26T20:00:00Z",
-      "canales": [
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Besiktas",
-        "Hapoel Beer Sheva"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-26-celta-vs-bournemouth",
-      "titulo": "Celta vs Bournemouth",
-      "competencia": "Europa League",
-      "tipo": "futbol",
-      "inicio": "2026-11-26T17:45:00Z",
-      "fin": "2026-11-26T20:00:00Z",
-      "canales": [
-        "ESPN 4",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Celta",
-        "Bournemouth"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-26-dinamo-zagreb-vs-bayer-leverkusen",
-      "titulo": "Dinamo Zagreb vs Bayer Leverkusen",
-      "competencia": "Europa League",
-      "tipo": "futbol",
-      "inicio": "2026-11-26T17:45:00Z",
-      "fin": "2026-11-26T20:00:00Z",
-      "canales": [
-        "ESPN 3",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Dinamo Zagreb",
-        "Bayer Leverkusen"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-26-marsella-vs-levski-sofia",
-      "titulo": "Marsella vs Levski Sofia",
-      "competencia": "Europa League",
-      "tipo": "futbol",
-      "inicio": "2026-11-26T17:45:00Z",
-      "fin": "2026-11-26T20:00:00Z",
-      "canales": [
-        "ESPN 5",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Marsella",
-        "Levski Sofia"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-26-olympiacos-vs-milan",
-      "titulo": "Olympiacos vs Milan",
-      "competencia": "Europa League",
-      "tipo": "futbol",
-      "inicio": "2026-11-26T17:45:00Z",
-      "fin": "2026-11-26T20:00:00Z",
-      "canales": [
-        "ESPN 2",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Olympiacos",
-        "Milan"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-26-salzburgo-vs-ararat-armenia",
-      "titulo": "Salzburgo vs Ararat-Armenia",
-      "competencia": "Europa League",
-      "tipo": "futbol",
-      "inicio": "2026-11-26T17:45:00Z",
-      "fin": "2026-11-26T20:00:00Z",
-      "canales": [
-        "ESPN 7",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Salzburgo",
-        "Ararat-Armenia"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-26-union-saint-gilloise-vs-lech-poznan",
-      "titulo": "Union Saint-Gilloise vs Lech Poznan",
-      "competencia": "Europa League",
-      "tipo": "futbol",
-      "inicio": "2026-11-26T17:45:00Z",
-      "fin": "2026-11-26T20:00:00Z",
-      "canales": [
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Union Saint-Gilloise",
-        "Lech Poznan"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-26-viktoria-plzen-vs-benfica",
-      "titulo": "Viktoria Plzen vs Benfica",
-      "competencia": "Europa League",
-      "tipo": "futbol",
-      "inicio": "2026-11-26T17:45:00Z",
-      "fin": "2026-11-26T20:00:00Z",
-      "canales": [
-        "ESPN",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Viktoria Plzen",
-        "Benfica"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-26-crystal-palace-vs-real-sociedad",
-      "titulo": "Crystal Palace vs Real Sociedad",
-      "competencia": "Europa League",
-      "tipo": "futbol",
-      "inicio": "2026-11-26T20:00:00Z",
-      "fin": "2026-11-26T22:15:00Z",
-      "canales": [
-        "ESPN 2",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Crystal Palace",
-        "Real Sociedad"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-26-ferencvaros-vs-celje",
-      "titulo": "Ferencvaros vs Celje",
-      "competencia": "Europa League",
-      "tipo": "futbol",
-      "inicio": "2026-11-26T20:00:00Z",
-      "fin": "2026-11-26T22:15:00Z",
-      "canales": [
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Ferencvaros",
-        "Celje"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-26-hoffenheim-vs-sturm-graz",
-      "titulo": "Hoffenheim vs Sturm Graz",
-      "competencia": "Europa League",
-      "tipo": "futbol",
-      "inicio": "2026-11-26T20:00:00Z",
-      "fin": "2026-11-26T22:15:00Z",
-      "canales": [
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Hoffenheim",
-        "Sturm Graz"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-26-juventus-vs-omonia",
-      "titulo": "Juventus vs Omonia",
-      "competencia": "Europa League",
-      "tipo": "futbol",
-      "inicio": "2026-11-26T20:00:00Z",
-      "fin": "2026-11-26T22:15:00Z",
-      "canales": [
-        "ESPN",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Juventus",
-        "Omonia"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-26-lyon-vs-lillestrm",
-      "titulo": "Lyon vs Lillestrøm",
-      "competencia": "Europa League",
-      "tipo": "futbol",
-      "inicio": "2026-11-26T20:00:00Z",
-      "fin": "2026-11-26T22:15:00Z",
-      "canales": [
-        "ESPN 3",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Lyon",
-        "Lillestrøm"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-26-nec-nijmegen-vs-rennes",
-      "titulo": "NEC Nijmegen vs Rennes",
-      "competencia": "Europa League",
-      "tipo": "futbol",
-      "inicio": "2026-11-26T20:00:00Z",
-      "fin": "2026-11-26T22:15:00Z",
-      "canales": [
-        "ESPN 7",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "NEC Nijmegen",
-        "Rennes"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-26-ofi-creta-vs-anderlecht",
-      "titulo": "OFI Creta vs Anderlecht",
-      "competencia": "Europa League",
-      "tipo": "futbol",
-      "inicio": "2026-11-26T20:00:00Z",
-      "fin": "2026-11-26T22:15:00Z",
-      "canales": [
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "OFI Creta",
-        "Anderlecht"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-26-sparta-praga-vs-az-alkmaar",
-      "titulo": "Sparta Praga vs AZ Alkmaar",
-      "competencia": "Europa League",
-      "tipo": "futbol",
-      "inicio": "2026-11-26T20:00:00Z",
-      "fin": "2026-11-26T22:15:00Z",
-      "canales": [
-        "ESPN 5",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Sparta Praga",
-        "AZ Alkmaar"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-26-sunderland-vs-jagiellonia",
-      "titulo": "Sunderland vs Jagiellonia",
-      "competencia": "Europa League",
-      "tipo": "futbol",
-      "inicio": "2026-11-26T20:00:00Z",
-      "fin": "2026-11-26T22:15:00Z",
-      "canales": [
-        "ESPN 4",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Sunderland",
-        "Jagiellonia"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-26-torreense-vs-celtic",
-      "titulo": "Torreense vs Celtic",
-      "competencia": "Europa League",
-      "tipo": "futbol",
-      "inicio": "2026-11-26T20:00:00Z",
-      "fin": "2026-11-26T22:15:00Z",
-      "canales": [
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Torreense",
-        "Celtic"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-27-gp-de-qatar-practica-1",
-      "titulo": "GP de Qatar - Práctica 1",
+      "id": "2026-12-05-gp-de-abu-dhabi-practica-3",
+      "titulo": "GP de Abu Dhabi - Práctica 3",
       "competencia": "Fórmula 1",
       "tipo": "automovilismo",
-      "inicio": "2026-11-27T13:30:00Z",
-      "fin": "2026-11-27T14:30:00Z",
+      "inicio": "2026-12-05T10:30:00Z",
+      "fin": "2026-12-05T11:30:00Z",
       "canales": [
+        "Fox Sports",
         "Disney+ Premium"
       ],
       "palabras": [
-        "Qatar",
+        "Abu Dhabi",
         "F1"
       ],
       "destacado": false
     },
     {
-      "id": "2026-11-27-gp-de-qatar-practica-2",
-      "titulo": "GP de Qatar - Práctica 2",
+      "id": "2026-12-05-gp-de-abu-dhabi-clasificacion",
+      "titulo": "GP de Abu Dhabi - Clasificación",
       "competencia": "Fórmula 1",
       "tipo": "automovilismo",
-      "inicio": "2026-11-27T17:00:00Z",
-      "fin": "2026-11-27T18:00:00Z",
+      "inicio": "2026-12-05T14:00:00Z",
+      "fin": "2026-12-05T15:00:00Z",
       "canales": [
+        "Fox Sports",
         "Disney+ Premium"
       ],
       "palabras": [
-        "Qatar",
+        "Abu Dhabi",
         "F1"
       ],
       "destacado": false
     },
     {
-      "id": "2026-11-27-nottingham-forest-vs-chelsea",
-      "titulo": "Nottingham Forest vs Chelsea",
-      "competencia": "Premier League",
-      "tipo": "futbol",
-      "inicio": "2026-11-27T20:00:00Z",
-      "fin": "2026-11-27T22:15:00Z",
-      "canales": [
-        "ESPN",
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Nottingham Forest",
-        "Chelsea"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-28-gp-de-qatar-practica-3",
-      "titulo": "GP de Qatar - Práctica 3",
+      "id": "2026-12-06-gp-de-abu-dhabi-carrera",
+      "titulo": "GP de Abu Dhabi - Carrera",
       "competencia": "Fórmula 1",
       "tipo": "automovilismo",
-      "inicio": "2026-11-28T14:30:00Z",
-      "fin": "2026-11-28T15:30:00Z",
+      "inicio": "2026-12-06T13:00:00Z",
+      "fin": "2026-12-06T15:00:00Z",
       "canales": [
+        "Fox Sports",
         "Disney+ Premium"
       ],
       "palabras": [
-        "Qatar",
-        "F1"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-28-gp-de-qatar-clasificacion",
-      "titulo": "GP de Qatar - Clasificación",
-      "competencia": "Fórmula 1",
-      "tipo": "automovilismo",
-      "inicio": "2026-11-28T18:00:00Z",
-      "fin": "2026-11-28T19:00:00Z",
-      "canales": [
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Qatar",
-        "F1"
-      ],
-      "destacado": false
-    },
-    {
-      "id": "2026-11-29-gp-de-qatar-carrera",
-      "titulo": "GP de Qatar - Carrera",
-      "competencia": "Fórmula 1",
-      "tipo": "automovilismo",
-      "inicio": "2026-11-29T16:00:00Z",
-      "fin": "2026-11-29T18:00:00Z",
-      "canales": [
-        "Disney+ Premium"
-      ],
-      "palabras": [
-        "Qatar",
+        "Abu Dhabi",
         "F1"
       ],
       "destacado": true,
