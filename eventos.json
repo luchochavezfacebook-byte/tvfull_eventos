@@ -1,8 +1,42 @@
 {
   "version": 1,
   "semana": "2026-12-07",
-  "actualizado": "2026-12-11T18:45:00Z",
+  "actualizado": "2026-12-11T18:55:00Z",
   "eventos": [
+    {
+      "id": "2026-12-11-waiwen-vs-velez",
+      "titulo": "Waiwen vs Vélez",
+      "competencia": "Copa ACLAV Argentina",
+      "tipo": "otros",
+      "inicio": "2026-12-11T18:00:00Z",
+      "fin": "2026-12-11T20:00:00Z",
+      "canales": [
+        "Fox Sports 2",
+        "Disney+ Premium"
+      ],
+      "palabras": [
+        "Waiwen",
+        "Vélez"
+      ],
+      "destacado": false
+    },
+    {
+      "id": "2026-12-11-atp-next-gen-finals-rueda-preliminar-sesion-tarde",
+      "titulo": "ATP Next Gen Finals - Rueda preliminar (sesión tarde)",
+      "competencia": "ATP Finals Next Gen",
+      "tipo": "tenis",
+      "inicio": "2026-12-11T18:30:00Z",
+      "fin": "2026-12-11T20:30:00Z",
+      "canales": [
+        "ESPN 4",
+        "Disney+ Premium"
+      ],
+      "palabras": [
+        "ATP Finals",
+        "Next Gen"
+      ],
+      "destacado": false
+    },
     {
       "id": "2026-12-11-hamburgo-sv-vs-schalke-04",
       "titulo": "Hamburgo SV vs Schalke 04",
@@ -70,6 +104,39 @@
       "destacado": false
     },
     {
+      "id": "2026-12-11-la-dolfina-thai-polo-vs-la-dolfina-ii",
+      "titulo": "La Dolfina Thai Polo vs La Dolfina II",
+      "competencia": "Abierto Argentino de Polo Femenino",
+      "tipo": "otros",
+      "inicio": "2026-12-11T20:00:00Z",
+      "fin": "2026-12-11T22:00:00Z",
+      "canales": [
+        "Disney+ Premium"
+      ],
+      "palabras": [
+        "La Dolfina Thai Polo",
+        "La Dolfina II"
+      ],
+      "destacado": false
+    },
+    {
+      "id": "2026-12-11-ciudad-vs-ferro",
+      "titulo": "Ciudad vs Ferro",
+      "competencia": "Copa ACLAV Argentina",
+      "tipo": "otros",
+      "inicio": "2026-12-11T21:00:00Z",
+      "fin": "2026-12-11T23:00:00Z",
+      "canales": [
+        "Fox Sports 2",
+        "Disney+ Premium"
+      ],
+      "palabras": [
+        "Ciudad",
+        "Ferro"
+      ],
+      "destacado": false
+    },
+    {
       "id": "2026-12-11-talleres-vs-boca-femenino",
       "titulo": "Talleres vs Boca (Femenino)",
       "competencia": "Torneo Clausura Femenino",
@@ -85,6 +152,40 @@
       ],
       "destacado": true,
       "imagen": "imagenes/biblioteca/estadio-futbol-tribunas.jpg"
+    },
+    {
+      "id": "2026-12-11-instituto-vs-argentino-de-junin",
+      "titulo": "Instituto vs Argentino de Junín",
+      "competencia": "Liga Nacional de Básquet",
+      "tipo": "basquet",
+      "inicio": "2026-12-11T23:05:00Z",
+      "fin": "2026-12-12T01:35:00Z",
+      "canales": [
+        "DSports 2"
+      ],
+      "palabras": [
+        "Instituto",
+        "Argentino"
+      ],
+      "destacado": true,
+      "imagen": "imagenes/biblioteca/basquet-arena-interior.jpg"
+    },
+    {
+      "id": "2026-12-11-river-vs-san-lorenzo",
+      "titulo": "River vs San Lorenzo",
+      "competencia": "Copa ACLAV Argentina",
+      "tipo": "otros",
+      "inicio": "2026-12-12T00:00:00Z",
+      "fin": "2026-12-12T02:00:00Z",
+      "canales": [
+        "Fox Sports",
+        "Disney+ Premium"
+      ],
+      "palabras": [
+        "River",
+        "San Lorenzo"
+      ],
+      "destacado": false
     },
     {
       "id": "2026-12-12-levante-vs-alaves",
@@ -181,6 +282,22 @@
       "palabras": [
         "Paderborn",
         "Elversberg"
+      ],
+      "destacado": false
+    },
+    {
+      "id": "2026-12-12-san-lorenzo-vs-boca",
+      "titulo": "San Lorenzo vs Boca",
+      "competencia": "Liga Nacional de Básquet",
+      "tipo": "basquet",
+      "inicio": "2026-12-12T14:30:00Z",
+      "fin": "2026-12-12T17:00:00Z",
+      "canales": [
+        "Básquet Pass"
+      ],
+      "palabras": [
+        "San Lorenzo",
+        "Boca"
       ],
       "destacado": false
     },
@@ -455,6 +572,54 @@
       ],
       "destacado": true,
       "imagen": "imagenes/biblioteca/estadio-futbol-tribunas.jpg"
+    },
+    {
+      "id": "2026-12-12-lanus-vs-platense",
+      "titulo": "Lanús vs Platense",
+      "competencia": "Liga Nacional de Básquet",
+      "tipo": "basquet",
+      "inicio": "2026-12-12T23:30:00Z",
+      "fin": "2026-12-13T02:00:00Z",
+      "canales": [
+        "Básquet Pass"
+      ],
+      "palabras": [
+        "Lanús",
+        "Platense"
+      ],
+      "destacado": false
+    },
+    {
+      "id": "2026-12-12-independiente-de-oliva-vs-racing-de-chivilcoy",
+      "titulo": "Independiente de Oliva vs Racing de Chivilcoy",
+      "competencia": "Liga Nacional de Básquet",
+      "tipo": "basquet",
+      "inicio": "2026-12-13T00:00:00Z",
+      "fin": "2026-12-13T02:30:00Z",
+      "canales": [
+        "Básquet Pass"
+      ],
+      "palabras": [
+        "Independiente de Oliva",
+        "Racing Chivilcoy"
+      ],
+      "destacado": false
+    },
+    {
+      "id": "2026-12-12-la-union-de-formosa-vs-olimpico",
+      "titulo": "La Unión de Formosa vs Olímpico",
+      "competencia": "Liga Nacional de Básquet",
+      "tipo": "basquet",
+      "inicio": "2026-12-13T00:30:00Z",
+      "fin": "2026-12-13T03:00:00Z",
+      "canales": [
+        "Básquet Pass"
+      ],
+      "palabras": [
+        "La Unión",
+        "Olímpico"
+      ],
+      "destacado": false
     },
     {
       "id": "2026-12-13-lazio-vs-roma",
@@ -824,6 +989,38 @@
       "destacado": false
     },
     {
+      "id": "2026-12-13-atenas-vs-argentino-de-junin",
+      "titulo": "Atenas vs Argentino de Junín",
+      "competencia": "Liga Nacional de Básquet",
+      "tipo": "basquet",
+      "inicio": "2026-12-13T23:30:00Z",
+      "fin": "2026-12-14T02:00:00Z",
+      "canales": [
+        "Básquet Pass"
+      ],
+      "palabras": [
+        "Atenas",
+        "Argentino"
+      ],
+      "destacado": false
+    },
+    {
+      "id": "2026-12-13-penarol-de-mar-del-plata-vs-obera-tenis-club",
+      "titulo": "Peñarol de Mar del Plata vs Oberá Tenis Club",
+      "competencia": "Liga Nacional de Básquet",
+      "tipo": "basquet",
+      "inicio": "2026-12-14T00:00:00Z",
+      "fin": "2026-12-14T02:30:00Z",
+      "canales": [
+        "Básquet Pass"
+      ],
+      "palabras": [
+        "Peñarol",
+        "Oberá"
+      ],
+      "destacado": false
+    },
+    {
       "id": "2026-12-14-atalanta-vs-genoa",
       "titulo": "Atalanta vs Genoa",
       "competencia": "Serie A",
@@ -1083,6 +1280,22 @@
       "palabras": [
         "HB Køge",
         "Benfica Femenino"
+      ],
+      "destacado": false
+    },
+    {
+      "id": "2026-12-16-penarol-de-mar-del-plata-vs-boca",
+      "titulo": "Peñarol de Mar del Plata vs Boca",
+      "competencia": "Liga Nacional de Básquet",
+      "tipo": "basquet",
+      "inicio": "2026-12-17T01:05:00Z",
+      "fin": "2026-12-17T03:35:00Z",
+      "canales": [
+        "TyC Sports"
+      ],
+      "palabras": [
+        "Peñarol",
+        "Boca"
       ],
       "destacado": false
     },
@@ -1519,6 +1732,22 @@
       "palabras": [
         "Lecce",
         "Inter"
+      ],
+      "destacado": false
+    },
+    {
+      "id": "2026-12-18-instituto-vs-platense",
+      "titulo": "Instituto vs Platense",
+      "competencia": "Liga Nacional de Básquet",
+      "tipo": "basquet",
+      "inicio": "2026-12-18T23:00:00Z",
+      "fin": "2026-12-19T01:30:00Z",
+      "canales": [
+        "DSports"
+      ],
+      "palabras": [
+        "Instituto",
+        "Platense"
       ],
       "destacado": false
     }
