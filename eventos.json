@@ -69,7 +69,8 @@
         "Tevez",
         "Boca"
       ],
-      "destacado": true
+      "destacado": true,
+      "imagen": "imagenes/biblioteca/estadio-futbol-tribunas.jpg"
     }
   ]
 }
