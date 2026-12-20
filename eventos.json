@@ -53,6 +53,24 @@
         "Camioneros"
       ],
       "destacado": false
+    },
+    {
+      "id": "2026-12-20-despedida-tevez",
+      "titulo": "Despedida de Tevez: Boca vs Amigos de Tevez",
+      "competencia": "Adiós Apache",
+      "tipo": "futbol",
+      "inicio": "2026-12-20T21:40:00Z",
+      "fin": "2026-12-20T23:55:00Z",
+      "canales": [
+        "ESPN",
+        "Disney+ Premium"
+      ],
+      "palabras": [
+        "Tevez",
+        "Boca"
+      ],
+      "destacado": true,
+      "imagen": "imagenes/biblioteca/estadio-futbol-tribunas.jpg"
     }
   ]
 }
